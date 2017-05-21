@@ -50,9 +50,11 @@ querying but edits should be done through tables.
 
 ### dump
 Dump with command something like:
-`"F:\Program Files\PostgreSQL\9.6\bin\pg_dump" -h localhost -d learning-from-our-past -U postgres --format=d --jobs=4 -f karjala_dump`
+`pg_dump -h localhost -d learning-from-our-past -U postgres --format=d --jobs=4 -f karjala_dump`
 
 ### restore
 
-`"F:\Program Files\PostgreSQL\9.6\bin\pg_restore" -j 10 -O -h localhost -d karjala -U postgres karjala_dump`
+`pg_restore -j 10 -O -h localhost -d karjala -U postgres karjala_dump`
+
+or if pg_restore is not in your path: `F:\Program Files\PostgreSQL\9.6\bin\pg_restore"`
 
