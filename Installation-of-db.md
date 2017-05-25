@@ -58,3 +58,10 @@ Dump with command something like:
 
 or if pg_restore is not in your path: `F:\Program Files\PostgreSQL\9.6\bin\pg_restore"`
 
+### update your database
+If you have the database already, you can update it from dump with:
+```
+dropdb -U postgres learning_from_our_past
+createdb -U postgres learning_from_our_past
+pg_restore -j 10 -O -h localhost -d learning_from_our_past -U postgres karjala_dump
+```
