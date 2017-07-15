@@ -11,7 +11,9 @@ port: 5432
 username: <your user name for database>
 password: <your password for database>
 ```
-Username and password will be created on request. Please **DO NOT** save your password into your source code! Preferable use [PGPASSFILE](https://www.postgresql.org/docs/9.6/static/libpq-pgpass.html) with your software if possible. Find out how to use it with the client program/programming language of your choice (R, Python).
+Username and password will be created on request. 
+
+Please **DO NOT** save your password into your source code! Preferable use [PGPASSFILE](https://www.postgresql.org/docs/9.6/static/libpq-pgpass.html) with your software if possible. Find out how to use it with the client program/programming language of your choice (R, Python).
 
 ## Connecting with Microsoft Access
 Access connects through ODBC-driver settings which takes the parameters listed above. More specific instructions will be added later.
