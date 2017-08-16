@@ -11,9 +11,9 @@ port: 5432
 username: <your user name for database>
 password: <your password for database>
 ```
-Username and password will be created on request. 
+Username and password will be created for you on request. Ask about them in [Slack](learningfromourpast.slack.com) or via email.
 
-Please **DO NOT** save your password into your source code! Preferably use [PGPASSFILE](https://www.postgresql.org/docs/9.6/static/libpq-pgpass.html) with your software if possible. Find out yourself how to use it with the client program/programming language of your choice (R, Python) or ask help on Slack.
+If you use *R* or some other programming language to access the data please **DO NOT** save your password into your source code! Preferably use [PGPASSFILE](https://www.postgresql.org/docs/9.6/static/libpq-pgpass.html) with your software if possible. Find out yourself how to use it with the client program/programming language of your choice (R, Python) or ask help on Slack.
 
 ## Connecting with Microsoft Access
 Access connects through ODBC-driver settings which takes the parameters listed above. More specific instructions will be added later.
