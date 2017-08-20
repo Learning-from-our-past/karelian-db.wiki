@@ -16,4 +16,11 @@ Username and password will be created for you on request. Ask about them in [Sla
 If you use *R* or some other programming language to access the data please **DO NOT** save your password into your source code! Preferably use [PGPASSFILE](https://www.postgresql.org/docs/9.6/static/libpq-pgpass.html) with your software if possible. Find out yourself how to use it with the client program/programming language of your choice (R, Python) or ask help on Slack.
 
 ## Connecting with Microsoft Access
-Access connects through ODBC-driver settings which takes the parameters listed above. More specific instructions will be added later.
+### ODBC-drivers
+
+1. Check is your MS Access 32bit or 64bit version. This can be seen in *File > Account > About Access*. 
+2. Download and install the Postgres [ODBC-drivers](https://www.postgresql.org/ftp/odbc/versions/msi/). Select one from the list with name *psqlodbc_09_06_0400-XX.zip* where **XX** is x64 if your Access version was *64bit* and x86 if your Access version is 32bit. Here is a direct links for the drivers:
+  * [Drivers for 32bit version](https://ftp.postgresql.org/pub/odbc/versions/msi/psqlodbc_09_06_0410-x86.zip)
+  * [Drivers for 64bit version](https://ftp.postgresql.org/pub/odbc/versions/msi/psqlodbc_09_06_0410-x64.zip)
+3. Extract zip file and install the drivers.
+
