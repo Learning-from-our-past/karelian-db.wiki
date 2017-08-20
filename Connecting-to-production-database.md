@@ -58,4 +58,4 @@ For some reason Access messes up the boolean values and shows them as 0 and -1. 
 
 1. Right click the table which contains boolean values on the left and select "Design view"
 2. In design view select the field which has boolean value (Yes/No)
-3. From the bottom of the screen select tab "Lookup" and select from drop down select "Check box"
+3. From the bottom of the screen select tab "Lookup" and select from drop down select "Check box". Now the boolean values should be shown as clickable check boxes in table view.
