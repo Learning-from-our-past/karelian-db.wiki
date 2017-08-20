@@ -1,7 +1,7 @@
 Central production server is running on servers of the University of Helsinki.
 
 ## VPN?
-To access the server, you have to be in the university's network or use VPN. Instructions for the VPN setup can be found from [here](https://helpdesk.it.helsinki.fi/ohjeet/tuki-ja-neuvonta/ohjeistus/yliopiston-palvelujen-etakaytto) or by contacting university's it-helpdesk.
+To access the server, you have to be in the university's network or use VPN. Instructions for the VPN setup can be found from [here](https://helpdesk.it.helsinki.fi/ohjeet/tuki-ja-neuvonta/ohjeistus/yliopiston-palvelujen-etakaytto) or by contacting university's it-helpdesk. You'll need to install the *[Pulse Secure](https://helpdesk.it.helsinki.fi/ohjeet/kirjautuminen-ja-yhteydet/verkkoyhteydet/vpn-yhteys-kotikoneella-pulse-securen-asennus-winmac)* software.
 
 ## Connecting
 After you are in University of Helsinki's intranet, you can contact to database with following details:
