@@ -23,4 +23,6 @@ If you use *R* or some other programming language to access the data please **DO
   * [Drivers for 32bit version](https://ftp.postgresql.org/pub/odbc/versions/msi/psqlodbc_09_06_0410-x86.zip)
   * [Drivers for 64bit version](https://ftp.postgresql.org/pub/odbc/versions/msi/psqlodbc_09_06_0410-x64.zip)
 3. Extract zip file and install the drivers.
+4. Open ODBC Drivers (ODBC-tietolähteet in Finnish) from startup menu
+5. Select "Käyttäjätietolähde" tab and click "Lisää" and select *PostgreSQL Unicode" from the list (again x64 might be x86 if you installed 32bit version of drivers)
 
