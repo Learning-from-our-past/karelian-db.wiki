@@ -39,3 +39,23 @@ If you use *R* or some other programming language to access the data please **DO
 8. Click "Datasource" button and uncheck "Bools as char" checkbox.
 9. Click on "page 2" and check "True is -1" and uncheck "updateable cursors". Click ok and save the changes.
 
+### Connecting with Access
+1. Create a new MS Access database.
+2. Click "External Data" from top bar and select "ODBC Database" from toolbar.
+3. In new dialog you have two choices:
+
+* Import the source data into a new table in the current database: This essentially copies the data from central db to your local Access db. Any changes you make affect only your copy. Probably useful if you intend to manipulate the data a lot or need great amounts of it. 
+* Link to the data source by creating a linked table: Data you see is the data in the central database. Any changes will affect to the central database. Nice for small queries and fixing the data. It is likely a good idea to avoid huge queries (such as pulling all persons from the database multiple times)
+
+Select the option which suits your needs and click OK.
+4. Select "Konetietolähde" tab (machine source) and select the data source you created before. In this case it is *KarelianDatabase* and click OK.
+5. A list of tables available at the central database appears. Select all tables which begin with "siirtokarjalaisten_tie" or just those you are interested in and click ok.
+6. Access asks you to select the field in table which corresponds an unique id. Usually this is the field *id* so select it.
+7. Access should now show the tables on left. The globe icon means that the table is located in the remote database. Click
+
+### Show booleans as checkboxes
+For some reason Access messes up the boolean values and shows them as 0 and -1. Here is how to change them to show as checkboxes instead.
+
+1. Right click the table which contains boolean values on the left and select "Design view"
+2. In design view select the field which has boolean value (Yes/No)
+3. From the bottom of the screen select tab "Lookup" and select from drop down select "Check box"
