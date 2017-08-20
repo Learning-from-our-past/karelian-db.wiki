@@ -25,4 +25,17 @@ If you use *R* or some other programming language to access the data please **DO
 3. Extract zip file and install the drivers.
 4. Open ODBC Drivers (ODBC-tietolähteet in Finnish) from startup menu
 5. Select "Käyttäjätietolähde" tab and click "Lisää" and select *PostgreSQL Unicode" from the list (again x64 might be x86 if you installed 32bit version of drivers)
+6. Fill in the connection details:
+
+* Data Source: just a name for the source. Name however you like
+* Database: *learning-from-our-past*
+* Server: *karelia-17.it.helsinki.fi*
+* User name: your username
+* SSL mode: *require*
+* Port *5432*
+* Password: your password
+
+7. Click test to see if the connection worked.
+8. Click "Datasource" button and uncheck "Bools as char" checkbox.
+9. Click on "page 2" and check "True is -1" and uncheck "updateable cursors". Click ok and save the changes.
 
