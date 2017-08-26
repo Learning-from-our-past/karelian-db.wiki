@@ -1,7 +1,7 @@
 Here are some tips and advice on the usage of the database.
 
-## Avoid very large queries such as pulling all the data from db at once
-If possible, you should probably avoid doing this needlessly often since it is quite slow when the amount of data is large. Instead try to fetch all the data once and cache it some way (files, local database etc) to your local machine. For example, if you have a R script which first downloads the data and then does something to them, separate these scripts so that you can download everything *just once* and then work with the raw data rest of the session without downloading it again.
+## Avoid doing very large queries needlessly
+If possible, you should probably avoid pulling all of the data needlessly often since it is quite slow when the amount of data is large. Instead try to fetch all the data once and cache it some way (files, local database etc) to your local machine. For example, if you have a R script which first downloads the data and then does something to it, separate these scripts so that you can download everything *just once* and then work with the raw data rest of your work session without downloading it again every time you try your code.
 
 ## Data exploration tools
 To explore the data in the database, the most efficient way is likely to do SQL queries to the database with some existing software. Some examples which should be good for this are:
