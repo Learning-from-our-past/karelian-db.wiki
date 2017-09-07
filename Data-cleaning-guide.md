@@ -10,6 +10,9 @@ Please check the [user privileges](https://github.com/Learning-from-our-past/kar
 ## I can't INSERT or DELETE rows
 Yes, these actions are disabled for now until *Kaira* has support to recognize these changes properly. Note this limitation before changing the children records. However, this feature is coming later. If you are in need of this feature, ask about it in Slack and maybe we can prioritize it.
 
+## How to "delete" invalid data?
+Most of the tables contain at least some bogus data as a result of errors during the extraction process. If you think that the data row is invalid, set **invalidData** flag to **TRUE**. Then in your research, you have to filter out rows from tables which have invalidData set as true. Later on we can probably actually delete some of the data for real, but for now toggling one flag is enough. In case you accidentally set the flag true, you can just set it back false.
+
 # Specific guidelines
 
 ## Child
